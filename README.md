@@ -1,5 +1,5 @@
 
-![download](https://github.com/user-attachments/assets/4d3c85a6-c6fa-43c4-91d0-6b14512c6259)
+<!-- ![download](https://github.com/user-attachments/assets/4d3c85a6-c6fa-43c4-91d0-6b14512c6259) -->
 
 
 # 💫 About Me: 
